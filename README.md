@@ -16,4 +16,4 @@ Atualmente estudando **Sistemas de Informação** nunca é tarde para começar.
 
 ## Anseio chegar nessa parte ⬇️⬇️⬇️
 
-![Image](https://github.com/user-attachments/assets/10d6c813-e2c6-4d78-b5b5-881ba00a5f37)
+![Image](https://github.com/user-attachments/assets/7635abbc-ce62-482d-9cbe-e48adbec3453)
