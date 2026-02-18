@@ -1,6 +1,6 @@
-### Boa Noite Professor JONATHAN!
+### Bom Dia, Boa Tarde, Boa Noite!
 
-# Sou eu, Edicley Machado
+# Eu sou Edicley Machado
 
 # um pouco sobre mim 😁
 
