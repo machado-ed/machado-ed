@@ -14,6 +14,3 @@ Atualmente estudando **Sistemas de Informação** nunca é tarde para começar.
 - 🔍 Explorando o universo do desenvolvimento web
 - 🤔 Descobrindo qual área eu mais curto
 
-## Anseio chegar nessa parte ⬇️⬇️⬇️
-
-![Image](https://github.com/user-attachments/assets/7635abbc-ce62-482d-9cbe-e48adbec3453)
